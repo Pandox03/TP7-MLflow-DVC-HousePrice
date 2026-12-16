@@ -1,6 +1,6 @@
 stages:
   train:
-    cmd: python src/train.py
+    cmd: .venv\Scripts\python.exe src\train.py
     deps:
       - data/raw/house_prices.csv
       - src/train.py
