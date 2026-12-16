@@ -1,0 +1,54 @@
+import sys
+
+import joblib
+import pandas as pd
+import requests
+
+from app.nlp import extract_features
+
+MODEL_PATH = "models/model.joblib"
+model = joblib.load(MODEL_PATH)
+
+REQUIRED_FIELDS = [
+    "area_m2",
+    "bedrooms",
+    "bathrooms",
+    "age_years",
+    "distance_center_km",
+    "neighborhood",
+]
+
+
+def main():
+    if len(sys.argv) > 1:
+        message = " ".join(sys.argv[1:])
+        print("Décrivez le logement :", message)
+    else:
+        message = input("Décrivez le logement : ")
+    try:
+        features = extract_features(message)
+        values = features.model_dump()
+        print("\nCaractéristiques extraites et validées :")
+        print(values)
+
+        missing = [name for name in REQUIRED_FIELDS if values.get(name) is None]
+        if missing:
+            print("\nInformations manquantes :", ", ".join(missing))
+            print("Complétez la description avant la prédiction.")
+            return
+
+        X = pd.DataFrame([values], columns=REQUIRED_FIELDS)
+        prediction = model.predict(X)[0]
+        print(f"\nPrix estimé : {prediction:,.2f} MAD")
+    except requests.exceptions.ConnectionError:
+        print(
+            "\nImpossible de traiter la demande : "
+            "Ollama n'est pas joignable (http://localhost:11434). "
+            "Démarrez Ollama puis réessayez."
+        )
+    except Exception as error:
+        print("\nImpossible de traiter la demande :", error)
+
+
+if __name__ == "__main__":
+    main()

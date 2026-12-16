@@ -1,0 +1,6 @@
+﻿Décrivez le logement : Maison a Maarif de 120 m2, 3 chambres, 2 salles de bain, 10 ans, a 5.5 km du centre.
+
+Caractéristiques extraites et validées :
+{'area_m2': 120.0, 'bedrooms': 3, 'bathrooms': 2, 'age_years': 10.0, 'distance_center_km': 5.5, 'neighborhood': 'Maarif'}
+
+Prix estimé : 1,678,769.43 MAD

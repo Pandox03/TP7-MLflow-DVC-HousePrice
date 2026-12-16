@@ -1,0 +1,161 @@
+{
+  "exercice1": {
+    "A": {
+      "message": "Maison à Maarif, 120 m², 3 chambres, 2 salles de bain, 10 ans, à 5,5 km du centre.",
+      "json": {
+        "area_m2": 120.0,
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "age_years": 10.0,
+        "distance_center_km": 5.5,
+        "neighborhood": "Maarif"
+      },
+      "raw": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+      "temps_s": 4.73
+    },
+    "B": {
+      "message": "Je souhaite acheter à Maarif une maison de 120 mètres carrés, comprenant trois chambres et deux salles de bain. Elle a dix ans et se situe à cinq kilomètres et demi du centre.",
+      "json": {
+        "area_m2": 120.0,
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "age_years": 10.0,
+        "distance_center_km": 0.5,
+        "neighborhood": null
+      },
+      "raw": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 0.5\n}",
+      "temps_s": 4.13
+    },
+    "identiques": false
+  },
+  "inc1": {
+    "message": "Je cherche un appartement de 90 m² avec deux chambres à Casablanca.",
+    "json": {
+      "area_m2": 90.0,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "age_years": null,
+      "distance_center_km": null,
+      "neighborhood": null
+    },
+    "missing": [
+      "bathrooms",
+      "age_years",
+      "distance_center_km",
+      "neighborhood"
+    ],
+    "prediction": null,
+    "temps_s": 4.27
+  },
+  "inc2": {
+    "message": "Je cherche une grande maison familiale dans un quartier calme.",
+    "json": {
+      "area_m2": null,
+      "bedrooms": null,
+      "bathrooms": null,
+      "age_years": null,
+      "distance_center_km": null,
+      "neighborhood": "un quartier calme"
+    },
+    "missing": [
+      "area_m2",
+      "bedrooms",
+      "bathrooms",
+      "age_years",
+      "distance_center_km"
+    ],
+    "prediction": null,
+    "temps_s": 4.12
+  },
+  "temperature": [
+    {
+      "essai": 1,
+      "temperature": 0,
+      "json": {
+        "area_m2": 120.0,
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "age_years": 10.0,
+        "distance_center_km": 5.5,
+        "neighborhood": "Maarif"
+      },
+      "temps_s": 4.32,
+      "raw": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+      "identique_au_1": true
+    },
+    {
+      "essai": 2,
+      "temperature": 0,
+      "json": {
+        "area_m2": 120.0,
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "age_years": 10.0,
+        "distance_center_km": 5.5,
+        "neighborhood": "Maarif"
+      },
+      "temps_s": 4.24,
+      "raw": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+      "identique_au_1": true
+    },
+    {
+      "essai": 3,
+      "temperature": 1,
+      "json": {
+        "area_m2": 120.0,
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "age_years": 10.0,
+        "distance_center_km": 5.5,
+        "neighborhood": null
+      },
+      "temps_s": 4.23,
+      "raw": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": null\n}",
+      "identique_au_1": false
+    },
+    {
+      "essai": 4,
+      "temperature": 1,
+      "json": {
+        "area_m2": 120.0,
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "age_years": 10.0,
+        "distance_center_km": 5.5,
+        "neighborhood": "Maarif"
+      },
+      "temps_s": 4.59,
+      "raw": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+      "identique_au_1": true
+    },
+    {
+      "essai": 5,
+      "temperature": 1,
+      "json": {
+        "area_m2": 120.0,
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "age_years": 10.0,
+        "distance_center_km": 5.5,
+        "neighborhood": "Maarif"
+      },
+      "temps_s": 4.48,
+      "raw": "{\n  \"area_m2\": 120,\n  \"bedrooms\": 3,\n  \"bathrooms\": 2,\n  \"age_years\": 10,\n  \"distance_center_km\": 5.5,\n  \"neighborhood\": \"Maarif\"\n}",
+      "identique_au_1": true
+    }
+  ],
+  "prediction": {
+    "message": "Maison à Maarif de 120 m2, 3 chambres, 2 salles de bain, 10 ans, à 5.5 km du centre.",
+    "json": {
+      "area_m2": 120.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "age_years": 10.0,
+      "distance_center_km": 5.5,
+      "neighborhood": "Maarif"
+    },
+    "missing": [],
+    "prix_mad": 1678769.426637127,
+    "temps_s": 4.46
+  }
+}
