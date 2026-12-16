@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+mlflow.db
+mlartifacts/
+mlruns/
+.dvc/cache/
+.dvc/tmp/
+results_summary.json
+run_tp7_experiments.py
