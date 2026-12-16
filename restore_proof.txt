@@ -1,0 +1,5 @@
+﻿MD5_V1=56033209CA588E32BDE6947E43FFCAAE
+HEAD_V1=area_m2,bedrooms,bathrooms,age_years,distance_center_km,neighborhood,price_mad | 193,7,4,33,9.1,Sidi Maarouf,2248977
+MD5_V2=06C6E5112BB666F04143C96A8FE5339A
+HEAD_V2=area_m2,bedrooms,bathrooms,age_years,distance_center_km,neighborhood,price_mad | 193,7,4,33,9.1,Sidi Maarouf,2361426
+HASH_V1_COMMIT=35597c3

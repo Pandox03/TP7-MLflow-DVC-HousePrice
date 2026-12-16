@@ -9,3 +9,5 @@ mlruns/
 .dvc/tmp/
 results_summary.json
 run_tp7_experiments.py
+capture_mlflow.py
+make_compare_table.py
