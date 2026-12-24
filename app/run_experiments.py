@@ -9,7 +9,7 @@ from pathlib import Path
 import joblib
 import pandas as pd
 
-from app.nlp import extract_features, extract_raw_features
+from app.nlp import extract_raw_features
 from app.schemas import HouseFeatures
 
 REQUIRED_FIELDS = [

@@ -1,8 +1,10 @@
+import os
+
 import requests
 
 from app.schemas import HouseFeatures
 
-OLLAMA_URL = "http://localhost:11434/api/chat"
+OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434/api/chat")
 MODEL_NAME = "qwen2.5:1.5b"
 
 
@@ -28,8 +30,8 @@ Message : {message}
     return response.json()["message"]["content"]
 
 
-def extract_features(message: str, temperature: float = 0) -> HouseFeatures:
-    raw = extract_raw_features(message, temperature=temperature)
+def extract_features(message: str) -> HouseFeatures:
+    raw = extract_raw_features(message)
     return HouseFeatures.model_validate_json(raw)
 
 
